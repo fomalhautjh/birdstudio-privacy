@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>拍鸟快选 BirdStudio — 隐私政策 (Privacy Policy)</title>
+  <style>
+    :root {
+      --bg: #0e1015;
+      --card: #161922;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei UI", sans-serif;
+      line-height: 1.7;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; color: #fff; }
+    h2 { margin: 24px 0 10px; font-size: 17px; color: var(--accent); }
+    p, li { font-size: 14.5px; color: #d1d5db; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    code {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge">100% 本地离线 · 零数据上传</div>
+      <h1>拍鸟快选 (BirdStudio) 隐私政策</h1>
+      <div class="meta">生效与最后更新日期：2026 年 12 月</div>
+
+      <p>
+        感谢使用 <strong>拍鸟快选 BirdStudio</strong>。我们高度重视摄影师的作品版权与个人隐私保护。本应用定位为<strong>纯本地离线桌面工具</strong>，特此向您清晰说明数据处理方式：
+      </p>
+
+      <h2>1. 零个人数据与照片收集</h2>
+      <ul>
+        <li><strong>不上传任何图像或元数据：</strong>您通过本应用打开的所有相机 RAW 原片（如 <code>.ARW</code>、<code>.CR3</code>、<code>.NEF</code>）及 <code>.JPG</code> 照片、拍摄时间、相机参数、EXIF GPS 经纬度坐标，均<strong>100% 仅在您的本地计算机内存与硬盘中读取与处理</strong>，绝不会传输至开发者或任何第三方服务器。</li>
+        <li><strong>不收集账号与遥测信息：</strong>本应用无需注册登录，不包含任何广告 SDK、行为追踪器或后台遥测统计组件。</li>
+      </ul>
+
+      <h2>2. 本地文件读写权限说明（Windows 桌面桥权限）</h2>
+      <p>
+        作为 Windows 桌面应用程序（<code>runFullTrust</code>），软件仅在您主动选择拍摄文件夹或执行操作时，在本地执行以下读写：
+      </p>
+      <ul>
+        <li>在您指定的照片目录中生成无损 <code>.xmp</code> 元数据侧车文件、选片本地索引缓存（<code>.birdstudio_gui_cache.json</code>）及您主动导出的裁切 JPG / 汇总表格，<strong>绝不修改相机原始 RAW 文件内容</strong>；</li>
+        <li>在系统标准应用数据目录（<code>%LOCALAPPDATA%\BirdStudio</code>）保存您的界面偏好设置与本地错误日志。卸载应用后您可随时删除该本地文件夹。</li>
+      </ul>
+
+      <h2>3. 本地回环通信说明</h2>
+      <p>
+        软件桌面界面组件（Microsoft Edge WebView2）与本地推理引擎之间仅通过本机回环地址（<code>127.0.0.1</code>）在您电脑内部交换界面数据，不监听局域网或公网连接，也不发起任何外部互联网请求。
+      </p>
+
+      <h2>4. 政策变更与联系方式</h2>
+      <p>
+        如本隐私政策发生更新，我们将在本页面发布最新版本并更新顶部生效日期。如您对本应用的数据与隐私保护有任何疑问，欢迎通过官方反馈页面与我们联系：<a href="https://github.com/fomalhautjh/birdstudio-privacy/issues" style="color: var(--accent);">github.com/fomalhautjh/birdstudio-privacy/issues</a>。
+      </p>
+    </div>
+
+    <div class="card" lang="en">
+      <div class="badge">100% Local &amp; Offline · Zero Data Collection</div>
+      <h1>BirdStudio Privacy Policy</h1>
+      <div class="meta">Effective &amp; Last Updated: December 2026</div>
+
+      <p>
+        <strong>BirdStudio</strong> is a 100% local, offline Windows desktop application for wildlife and bird photographers. Your privacy and copyright over your photographs are strictly protected:
+      </p>
+
+      <h2>1. No Data Collection or Transmission</h2>
+      <ul>
+        <li><strong>100% Local Processing:</strong> All camera RAW/JPEG decoding, AI bird detection, species classification, portrait scoring, and Lightroom <code>.xmp</code> sidecar generation run entirely offline on your local device.</li>
+        <li><strong>Zero Uploads &amp; Zero Telemetry:</strong> BirdStudio does not collect, store, transmit, or share any photographs, EXIF/GPS metadata, personal information, device identifiers, or usage analytics with any external server or third party. No user account or internet connection is required.</li>
+      </ul>
+
+      <h2>2. Local Disk Access (Windows Full-Trust Desktop Capability)</h2>
+      <p>
+        BirdStudio accesses local files strictly within folders explicitly opened by you to read photo previews and write non-destructive <code>.xmp</code> sidecars or user-requested exports, and stores local UI preferences under <code>%LOCALAPPDATA%\BirdStudio</code>. Original RAW image data is never modified.
+      </p>
+
+      <h2>3. Contact Us</h2>
+      <p>
+        If you have any questions regarding this Privacy Policy, please contact us via our support tracker at <a href="https://github.com/fomalhautjh/birdstudio-privacy/issues" style="color: var(--accent);">github.com/fomalhautjh/birdstudio-privacy/issues</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
